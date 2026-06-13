@@ -31,6 +31,7 @@ If a feature does not directly help users safely clean Downloads, do not add it.
 * Services should be testable without launching the WPF app.
 * Always summarize changed files after editing.
 * Always suggest build/test commands after changes.
+* Never add Co-Authored-By or any Claude/Anthropic credit to commit messages.
 
 ## Architecture
 
