@@ -1,7 +1,7 @@
 using System.Windows;
-using DownloadsOrganizer.App.ViewModels;
+using DownloadsOrganizer.App.Controllers;
 
-namespace DownloadsOrganizer.App.Views;
+namespace DownloadsOrganizer.App.Screens;
 
 public partial class MainWindow : Window
 {

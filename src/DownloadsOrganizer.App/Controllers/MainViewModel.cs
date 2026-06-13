@@ -1,7 +1,7 @@
 using System.ComponentModel;
 using System.Runtime.CompilerServices;
 
-namespace DownloadsOrganizer.App.ViewModels;
+namespace DownloadsOrganizer.App.Controllers;
 
 public class MainViewModel : INotifyPropertyChanged
 {
