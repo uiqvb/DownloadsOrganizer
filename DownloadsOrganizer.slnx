@@ -1,6 +1,6 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/DownloadsOrganizer.App/DownloadsOrganizer.App.csproj" />
-    <Project Path="src/DownloadsOrganizer.Tests/DownloadsOrganizer.Tests.csproj" />
+    <Project Path="src/App/DownloadsOrganizer.App.csproj" />
+    <Project Path="src/Tests/DownloadsOrganizer.Tests.csproj" />
   </Folder>
 </Solution>
